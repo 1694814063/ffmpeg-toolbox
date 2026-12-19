@@ -1,0 +1,37 @@
+MIT License
+
+Copyright (c) 2026 FFmpeg 工具箱 contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---------------------------------------------------------------------------
+关于内置版里的 FFmpeg
+---------------------------------------------------------------------------
+
+本仓库的源代码（ffmpeg_gui.py 等）采用上面的 MIT 许可证。
+
+仓库不包含 FFmpeg 本体。Release 里的「FFmpeg工具箱_内置版.exe」把
+FFmpeg / FFprobe 的可执行文件一起打包，FFmpeg 由其作者独立开发，
+遵循 LGPL v2.1+ 或 GPL v2+（取决于具体构建里启用了哪些组件），
+与本项目无关。相关源码、许可证全文见：
+
+    https://ffmpeg.org/legal.html
+    https://ffmpeg.org/download.html
+
+商用或再分发内置版时，请自行确认所用 FFmpeg 构建的许可证条件。
