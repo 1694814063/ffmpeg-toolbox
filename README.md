@@ -14,12 +14,14 @@
 
 exe 不放仓库（体积太大），去 [Releases](../../releases) 页下载：
 
-| 文件 | 体积 | 适合谁 |
+| 附件名 | 体积 | 适合谁 |
 | --- | --- | --- |
-| `FFmpeg工具箱.exe` | 约 10 MB | 电脑里已经有 ffmpeg（比如 `C:\ffmpeg\bin`、PATH 里能搜到） |
-| `FFmpeg工具箱_内置版.exe` | 约 116 MB | 什么都不想装，拷到别的电脑上直接双击就能用（ffmpeg + ffprobe 一起打进包里） |
+| `FFmpegToolbox-2.2-win64-lite.exe` | 约 10 MB | 电脑里已经有 ffmpeg（比如 `C:\ffmpeg\bin`、PATH 里能搜到） |
+| `FFmpegToolbox-2.2-win64-full.exe` | 约 116 MB | 什么都不想装，拷到别的电脑上直接双击就能用（ffmpeg + ffprobe 一起打进包里） |
 
-两个 exe 都是单文件、双击即用、不写注册表、不留安装目录。区别只是内置版把 ffmpeg 一起带上了。
+两个都是单文件、双击即用、不写注册表、不留安装目录。区别只是 `full` 把 ffmpeg 一起带上了。
+
+> 附件名是英文，因为 GitHub 会把上传名里的中文替换成点号（`FFmpeg工具箱_内置版.exe` 会变成 `FFmpeg._.exe`）。自己按下面的命令打包时，产物仍然叫 `FFmpeg工具箱.exe` / `FFmpeg工具箱_内置版.exe`，功能完全一样。
 
 ## 第一次打开
 
